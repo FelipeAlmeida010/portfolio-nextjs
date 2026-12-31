@@ -40,16 +40,6 @@ const Hero = () => {
             >
               Contrate-me
             </a>
-
-            <a
-              href="https://www.linkedin.com/in/felipe-almeida-04"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View LinkedIn Profile"
-              className="bg-secondary text-neutral rounded-lg px-[14px] py-[10px] text-sm transition hover:opacity-90"
-            >
-              Perfil do LinkedIn
-            </a>
           </div>
         </div>
 
